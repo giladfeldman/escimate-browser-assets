@@ -10,10 +10,10 @@
   }
  },
  "effectcheck": {
-  "version": "0.7.31",
+  "version": "0.7.32",
   "webR": "0.6.0",
   "r": "4.6.0",
-  "file": "effectcheck_0.7.31.tgz",
-  "sha256": "22997bfa5a02bad1844e3337f31a3f5e98bf5930478e7988089db424558a3509"
+  "file": "effectcheck_0.7.32.tgz",
+  "sha256": "8fcd66e39dc764e6bf669be7bf19420b3a381da5a1446763f3959ae7734b2e28"
  }
 }
